@@ -1124,7 +1124,8 @@
                         "dtls",
                         "ssh",
                         "rdp",
-                        "ntp"
+                        "ntp",
+                        "wireguard"
                       ]
                     },
                     {
@@ -1141,7 +1142,8 @@
                           "dtls",
                           "ssh",
                           "rdp",
-                          "ntp"
+                          "ntp",
+                          "wireguard"
                         ]
                       }
                     }
@@ -10563,7 +10565,8 @@
                     "dtls",
                     "ssh",
                     "rdp",
-                    "ntp"
+                    "ntp",
+                    "wireguard"
                   ]
                 },
                 {
@@ -10580,7 +10583,8 @@
                       "dtls",
                       "ssh",
                       "rdp",
-                      "ntp"
+                      "ntp",
+                      "wireguard"
                     ]
                   }
                 }
@@ -11196,7 +11200,8 @@
                     "dtls",
                     "ssh",
                     "rdp",
-                    "ntp"
+                    "ntp",
+                    "wireguard"
                   ]
                 },
                 {
@@ -11213,7 +11218,8 @@
                       "dtls",
                       "ssh",
                       "rdp",
-                      "ntp"
+                      "ntp",
+                      "wireguard"
                     ]
                   }
                 }
@@ -16405,7 +16411,8 @@
                         "dtls",
                         "ssh",
                         "rdp",
-                        "ntp"
+                        "ntp",
+                        "wireguard"
                       ]
                     },
                     {
@@ -16422,7 +16429,8 @@
                           "dtls",
                           "ssh",
                           "rdp",
-                          "ntp"
+                          "ntp",
+                          "wireguard"
                         ]
                       }
                     }
@@ -17177,7 +17185,8 @@
                     "dtls",
                     "ssh",
                     "rdp",
-                    "ntp"
+                    "ntp",
+                    "wireguard"
                   ]
                 },
                 {
@@ -17194,7 +17203,8 @@
                       "dtls",
                       "ssh",
                       "rdp",
-                      "ntp"
+                      "ntp",
+                      "wireguard"
                     ]
                   }
                 }
