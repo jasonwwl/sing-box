@@ -21,5 +21,8 @@ func STUNMessage(_ context.Context, metadata *adapter.InboundContext, packet []b
 		return os.ErrInvalid
 	}
 	metadata.Protocol = C.ProtocolSTUN
+	if isTailscaleSTUNRequest(packet) {
+		metadata.Client = C.ClientTailscale
+	}
 	return nil
 }

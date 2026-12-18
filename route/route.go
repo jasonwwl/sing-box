@@ -35,6 +35,7 @@ const maxSniffPacketBuffers = 16
 var defaultPacketSniffers = []sniff.PacketSniffer{
 	sniff.DomainNameQuery,
 	sniff.QUICClientHello,
+	sniff.TailscaleDisco,
 	sniff.STUNMessage,
 	sniff.UTP,
 	sniff.UDPTracker,
